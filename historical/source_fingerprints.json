@@ -1,0 +1,34 @@
+{
+  "alldata_optical_first_round.json": {
+    "original_sha256": "960bc9c71a42fcc2056e1cdede95c7c0bbd24439f339bb3afc363a0e8c4e4b9c",
+    "public_sha256": "fcb0505c54c8f6d88be67707f7cb79ffecf208173e93165f4c22a00bb7b22a9a"
+  },
+  "full_train_optical_comparison.json": {
+    "original_sha256": "fc6d4c33678604eb3701d29031e3230be7cfbf4cc46c78b0b51539d05d199aaf",
+    "public_sha256": "8e231dccc87f00e52e3b6b0416c1d870c38e41665e287d9f201fbae47d898288"
+  },
+  "historical_controller_comparison.json": {
+    "original_sha256": "1ed45647aa4360daf53b0ac671a68e09689c39febed368387059c505ffe56839",
+    "public_sha256": "f29231ed8addfbe9fd45436d5370bf01d8e19fb596dbb5c4dfc3b8c5061609f2"
+  },
+  "historical_rx_slide_gate.json": {
+    "original_sha256": "50a3c420a34f4301fe810558a5ed4a1fbdd5413496f5a118dbfd581455097706",
+    "public_sha256": "85ed3114f52010b273e4419b8bd82148e1e2fe304b89ee0abcdf904cabab9233"
+  },
+  "historical_hotspot_slide_gate.json": {
+    "original_sha256": "ce6333726e1cb381322bd25ac13d7403911cff9df9b21abe7c914880f8dd15ad",
+    "public_sha256": "9551fa967aa28b48df5a792ef4b56c673ad353d49a22f7ff5791a6dfb591e727"
+  },
+  "plan_split_receipt.json": {
+    "original_sha256": "82cc8206f9ec833658444d79a435b3f7608fd7c5492ffb02f1f9ac3f3c57f920",
+    "public_sha256": "a2659f4212b0b0c60b536c3b35c9eadc139c70267ce099e08888e382ae07ea74"
+  },
+  "VTouch_D1全量原生边缘监督与整计划验证_20261203.md": {
+    "original_sha256": "1dc66009b2b8e427f900e79610590a8b00bca5f8c8298662f138d6e02725b28a",
+    "public_scope": "Source identity of the archived comparison described in README."
+  },
+  "VTouch_横滑迁移与轴向串扰复核_20261201.md": {
+    "original_sha256": "9e2d2eca269245330fb1832e204dbc112042ebd42530a4da1db1fa1b326891d6",
+    "public_scope": "Source identity of the archived comparison described in README."
+  }
+}

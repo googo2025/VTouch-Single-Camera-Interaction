@@ -1,0 +1,4238 @@
+{
+  "source": "VTouch calibrated station inventory (internal archival fingerprint retained)",
+  "source_sha256": "9dd8ecd82c6cd10e22d46f7c3686e1b52b4e5ed08d6e6d1578b002772cbe936a",
+  "purpose": "Offline benchmarking of camera features on printer-supervised station, load and travel.",
+  "consumer": "station_ablation.py",
+  "labels": "Nominal machine travel, installed axial station and recorded fixture angle.",
+  "sample": "One evaluation target per trial, no shape teachers. Five pre-load and three loaded-window input frames.",
+  "methods": {
+    "prior": [],
+    "appearance": [
+      "appearance"
+    ],
+    "DIS": [
+      "dis"
+    ],
+    "hotspot": [
+      "hot"
+    ],
+    "rings": [
+      "rings"
+    ],
+    "hotspot_rings": [
+      "hot",
+      "rings"
+    ],
+    "spatial_fusion": [
+      "hot",
+      "rings",
+      "linked"
+    ]
+  },
+  "bootstrap": "20,000 paired acquisition-plan resamples, seed 271",
+  "samples": [
+    {
+      "id": "S-0001",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0002",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0003",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0004",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0005",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0006",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0007",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0008",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0009",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0010",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0011",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0012",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0013",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0014",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0015",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0016",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0017",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0018",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0019",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0020",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0021",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0022",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0023",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0024",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0025",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0026",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0027",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0028",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0029",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0030",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0031",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0032",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0033",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0034",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0035",
+      "plan": "SPLAN-01",
+      "supported": false,
+      "fold": 0,
+      "angle": 0.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0036",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0037",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0038",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0039",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0040",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0041",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0042",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0043",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0044",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0045",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0046",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0047",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0048",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0049",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0050",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0051",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0052",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0053",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0054",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0055",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0056",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0057",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0058",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0059",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0060",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0061",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0062",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0063",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0064",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0065",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0066",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0067",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0068",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0069",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0070",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0071",
+      "plan": "SPLAN-02",
+      "supported": false,
+      "fold": 1,
+      "angle": 30.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0072",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0073",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0074",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0075",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0076",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0077",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0078",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0079",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0080",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0081",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0082",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0083",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0084",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0085",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0086",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0087",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0088",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0089",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0090",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0091",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0092",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0093",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0094",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0095",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0096",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0097",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0098",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0099",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0100",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0101",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0102",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0103",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0104",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0105",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0106",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0107",
+      "plan": "SPLAN-03",
+      "supported": false,
+      "fold": 2,
+      "angle": 60.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0108",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0109",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0110",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0111",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0112",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0113",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0114",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0115",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0116",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0117",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0118",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0119",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0120",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0121",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0122",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0123",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0124",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0125",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0126",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0127",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0128",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0129",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0130",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0131",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0132",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0133",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0134",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0135",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0136",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0137",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0138",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0139",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0140",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0141",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0142",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0143",
+      "plan": "SPLAN-04",
+      "supported": false,
+      "fold": 3,
+      "angle": 90.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0144",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0145",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0146",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0147",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0148",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0149",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0150",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0151",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0152",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0153",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0154",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0155",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0156",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0157",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0158",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0159",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0160",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0161",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0162",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0163",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0164",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0165",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0166",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0167",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0168",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0169",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0170",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0171",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0172",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0173",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0174",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0175",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0176",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0177",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0178",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0179",
+      "plan": "SPLAN-05",
+      "supported": false,
+      "fold": 0,
+      "angle": 120.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0180",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0181",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0182",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0183",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0184",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0185",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0186",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0187",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0188",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0189",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0190",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0191",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0192",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0193",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0194",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0195",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0196",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0197",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0198",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0199",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0200",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0201",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0202",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0203",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0204",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0205",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0206",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0207",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0208",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0209",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0210",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0211",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0212",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0213",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0214",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0215",
+      "plan": "SPLAN-06",
+      "supported": false,
+      "fold": 1,
+      "angle": 150.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0216",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0217",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0218",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0219",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0220",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0221",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0222",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0223",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0224",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0225",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0226",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0227",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0228",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0229",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0230",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0231",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0232",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0233",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0234",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0235",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0236",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0237",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0238",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0239",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0240",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0241",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0242",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0243",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0244",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0245",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0246",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0247",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0248",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0249",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0250",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0251",
+      "plan": "SPLAN-07",
+      "supported": false,
+      "fold": 2,
+      "angle": 180.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0252",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0253",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0254",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0255",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0256",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0257",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0258",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0259",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0260",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0261",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0262",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0263",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0264",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0265",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0266",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0267",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0268",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0269",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0270",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0271",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0272",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0273",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0274",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0275",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0276",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0277",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0278",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0279",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0280",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0281",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0282",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0283",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0284",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0285",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0286",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0287",
+      "plan": "SPLAN-08",
+      "supported": false,
+      "fold": 3,
+      "angle": 210.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0288",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0289",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0290",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0291",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0292",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0293",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0294",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0295",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0296",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0297",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0298",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0299",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0300",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0301",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0302",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0303",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0304",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0305",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0306",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0307",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0308",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0309",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0310",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0311",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0312",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0313",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0314",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0315",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0316",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0317",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0318",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0319",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0320",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0321",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0322",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0323",
+      "plan": "SPLAN-09",
+      "supported": false,
+      "fold": 0,
+      "angle": 240.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0324",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0325",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0326",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0327",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0328",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0329",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0330",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0331",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0332",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0333",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0334",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0335",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0336",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0337",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0338",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0339",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0340",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0341",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0342",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0343",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0344",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0345",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0346",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0347",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0348",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0349",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0350",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0351",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0352",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0353",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0354",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0355",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0356",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0357",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0358",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0359",
+      "plan": "SPLAN-10",
+      "supported": false,
+      "fold": 1,
+      "angle": 270.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0360",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0361",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0362",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0363",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0364",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0365",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0366",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0367",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0368",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0369",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0370",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0371",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0372",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0373",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0374",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0375",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0376",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0377",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0378",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0379",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0380",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0381",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0382",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0383",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0384",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0385",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0386",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0387",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0388",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0389",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0390",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0391",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0392",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0393",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0394",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0395",
+      "plan": "SPLAN-11",
+      "supported": false,
+      "fold": 2,
+      "angle": 300.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0396",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0397",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0398",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0399",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0400",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0401",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0402",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0403",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0404",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0405",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0406",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0407",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0408",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0409",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0410",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0411",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0412",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0413",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0414",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0415",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0416",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0417",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0418",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0419",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0420",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0421",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0422",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0423",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0424",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0425",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0426",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0427",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0428",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0429",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0430",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0431",
+      "plan": "SPLAN-12",
+      "supported": false,
+      "fold": 3,
+      "angle": 330.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0432",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 10.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0433",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 10.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0434",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 10.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0435",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 10.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0436",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 15.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0437",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 15.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0438",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 15.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0439",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 15.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0440",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 20.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0441",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 20.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0442",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 20.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0443",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 20.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0444",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 25.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0445",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 25.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0446",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 25.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0447",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 25.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0448",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 30.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0449",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 30.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0450",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 30.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0451",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 30.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0452",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 35.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0453",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 35.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0454",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 35.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0455",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 35.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0456",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 40.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0457",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 40.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0458",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 40.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0459",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 40.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0460",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 45.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0461",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 45.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0462",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 45.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0463",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 45.0,
+      "travel_mm": 15.0
+    },
+    {
+      "id": "S-0464",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 50.0,
+      "travel_mm": 0.0
+    },
+    {
+      "id": "S-0465",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 50.0,
+      "travel_mm": 5.0
+    },
+    {
+      "id": "S-0466",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 50.0,
+      "travel_mm": 10.0
+    },
+    {
+      "id": "S-0467",
+      "plan": "SPLAN-13",
+      "supported": true,
+      "fold": -1,
+      "angle": 0.0,
+      "axial_mm": 50.0,
+      "travel_mm": 15.0
+    }
+  ]
+}

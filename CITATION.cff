@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this version of the VTouch paper, code, and data."
+title: "VTouch: Single-camera visuotactile localization and control with an internally textured silicone sleeve"
+authors:
+  - name: "VTouch project contributors"
+version: "1.0.0"
+repository-code: "https://github.com/googo2025/VTouch-Single-Camera-Interaction"
+url: "https://github.com/googo2025/VTouch-Single-Camera-Interaction/releases/tag/v1.0.0"
+keywords:
+  - visuotactile sensing
+  - compliant interface
+  - contact localization
+  - optical flow

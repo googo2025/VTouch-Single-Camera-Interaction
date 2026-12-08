@@ -1,0 +1,391 @@
+{
+  "status": "TRIAL_SPLITS_REPRODUCED_PLAN_OVERLAP_CONFIRMED",
+  "protocol": {
+    "hash": "sha256(f'{fold}:{trial_key}')[:8] interpreted as hex modulo 5; fit >=2, validation ==0, conformal ==1",
+    "trial_index_sha256": "483c0c28882fd2310a3931c4d3387699c73841a545b62934770402a3fc16337e",
+    "source_script_sha256": "b4a6755e324ffee82b73d803a84e4046fecc23cc2b0fe815d0664fb190c3e83f",
+    "prior_summary_sha256": "46c5e6f77c9821ad88b0a7dc0fb15867bd01fcdb0f88bbb75a3ab2c98ef11ff0",
+    "trial_count": 1190,
+    "unique_plan_count": 23
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "calibration_file": "[internal path omitted]",
+      "calibration_sha256": "dbbb82d158ecc31a87dc57e9b9b7e093f91890e8ba362c374c92742aa1b3f618",
+      "ready_frames": 17795,
+      "roles": {
+        "fit": {
+          "ready_frames": 9360,
+          "trials": 47,
+          "plans": [
+            "historical-group-0020",
+            "historical-group-0022"
+          ],
+          "plan_count": 2
+        },
+        "validation": {
+          "ready_frames": 5529,
+          "trials": 19,
+          "plans": [
+            "historical-group-0020",
+            "historical-group-0022"
+          ],
+          "plan_count": 2
+        },
+        "conformal": {
+          "ready_frames": 2906,
+          "trials": 15,
+          "plans": [
+            "historical-group-0020",
+            "historical-group-0022"
+          ],
+          "plan_count": 2
+        }
+      },
+      "pairwise_plan_overlap": {
+        "fit_validation": [
+          "historical-group-0020",
+          "historical-group-0022"
+        ],
+        "fit_conformal": [
+          "historical-group-0020",
+          "historical-group-0022"
+        ],
+        "validation_conformal": [
+          "historical-group-0020",
+          "historical-group-0022"
+        ]
+      }
+    },
+    {
+      "fold": 1,
+      "calibration_file": "[internal path omitted]",
+      "calibration_sha256": "4e195ee755cbb1416002eec1561f09f7f000f171fd17b82d33ca510c89e9645c",
+      "ready_frames": 12690,
+      "roles": {
+        "fit": {
+          "ready_frames": 8426,
+          "trials": 47,
+          "plans": [
+            "historical-group-0006",
+            "historical-group-0022"
+          ],
+          "plan_count": 2
+        },
+        "validation": {
+          "ready_frames": 3216,
+          "trials": 18,
+          "plans": [
+            "historical-group-0006",
+            "historical-group-0022"
+          ],
+          "plan_count": 2
+        },
+        "conformal": {
+          "ready_frames": 1048,
+          "trials": 7,
+          "plans": [
+            "historical-group-0006",
+            "historical-group-0022"
+          ],
+          "plan_count": 2
+        }
+      },
+      "pairwise_plan_overlap": {
+        "fit_validation": [
+          "historical-group-0006",
+          "historical-group-0022"
+        ],
+        "fit_conformal": [
+          "historical-group-0006",
+          "historical-group-0022"
+        ],
+        "validation_conformal": [
+          "historical-group-0006",
+          "historical-group-0022"
+        ]
+      }
+    },
+    {
+      "fold": 2,
+      "calibration_file": "[internal path omitted]",
+      "calibration_sha256": "b3744d94bc1aa53e4286e7b716f1615ee9c34fbe1d99f56a63fd232ddeab846a",
+      "ready_frames": 24552,
+      "roles": {
+        "fit": {
+          "ready_frames": 17374,
+          "trials": 77,
+          "plans": [
+            "historical-group-0004",
+            "historical-group-0013"
+          ],
+          "plan_count": 2
+        },
+        "validation": {
+          "ready_frames": 2512,
+          "trials": 15,
+          "plans": [
+            "historical-group-0004",
+            "historical-group-0013"
+          ],
+          "plan_count": 2
+        },
+        "conformal": {
+          "ready_frames": 4666,
+          "trials": 25,
+          "plans": [
+            "historical-group-0004",
+            "historical-group-0013"
+          ],
+          "plan_count": 2
+        }
+      },
+      "pairwise_plan_overlap": {
+        "fit_validation": [
+          "historical-group-0004",
+          "historical-group-0013"
+        ],
+        "fit_conformal": [
+          "historical-group-0004",
+          "historical-group-0013"
+        ],
+        "validation_conformal": [
+          "historical-group-0004",
+          "historical-group-0013"
+        ]
+      }
+    }
+  ],
+  "outer_splits": [
+    {
+      "fold": 0,
+      "source_sha256": "4109abc44e3f24f0e5ad2dbd3d6b91f6067b3e06a6b66da314514d098cd3a26f",
+      "roles": {
+        "train_all": {
+          "frames": 108483,
+          "trials": 700,
+          "plans": [
+            "historical-group-0014",
+            "historical-group-0008",
+            "historical-group-0015",
+            "historical-group-0009",
+            "historical-group-0016",
+            "historical-group-0010",
+            "historical-group-0017",
+            "historical-group-0018",
+            "historical-group-0019",
+            "historical-group-0011",
+            "historical-group-0021",
+            "historical-group-0012",
+            "historical-group-0013"
+          ],
+          "plan_count": 13,
+          "trials_by_family": {
+            "sidewall_static": 432,
+            "D1_NORMAL_CYCLES": 28,
+            "D2_AXIAL_SLIDE": 74,
+            "D4_TRANSVERSE_SLIDE": 54,
+            "cap_static": 112
+          }
+        },
+        "calibration": {
+          "frames": 17957,
+          "trials": 81,
+          "plans": [
+            "historical-group-0020",
+            "historical-group-0022"
+          ],
+          "plan_count": 2,
+          "trials_by_family": {
+            "D1_NORMAL_CYCLES": 27,
+            "sidewall_static": 54
+          }
+        },
+        "test": {
+          "frames": 68178,
+          "trials": 405,
+          "plans": [
+            "historical-group-0001",
+            "historical-group-0002",
+            "historical-group-0003",
+            "historical-group-0004",
+            "historical-group-0005",
+            "historical-group-0006",
+            "historical-group-0007"
+          ],
+          "plan_count": 7,
+          "trials_by_family": {
+            "sidewall_static": 215,
+            "D1_NORMAL_CYCLES": 26,
+            "D2_AXIAL_SLIDE": 34,
+            "D3_LONG_HOLD": 18,
+            "cap_static": 112
+          }
+        }
+      },
+      "pairwise_plan_overlap": {
+        "train_all_calibration": [],
+        "train_all_test": [],
+        "calibration_test": []
+      }
+    },
+    {
+      "fold": 1,
+      "source_sha256": "e6e28bb0cfda34c2ee04358c7ee650ddc72b5815f9b63327c336e08433bf4466",
+      "roles": {
+        "train_all": {
+          "frames": 119074,
+          "trials": 741,
+          "plans": [
+            "historical-group-0001",
+            "historical-group-0014",
+            "historical-group-0002",
+            "historical-group-0015",
+            "historical-group-0003",
+            "historical-group-0016",
+            "historical-group-0004",
+            "historical-group-0017",
+            "historical-group-0018",
+            "historical-group-0019",
+            "historical-group-0005",
+            "historical-group-0020",
+            "historical-group-0021",
+            "historical-group-0007"
+          ],
+          "plan_count": 14,
+          "trials_by_family": {
+            "sidewall_static": 485,
+            "D1_NORMAL_CYCLES": 54,
+            "D2_AXIAL_SLIDE": 36,
+            "D4_TRANSVERSE_SLIDE": 54,
+            "cap_static": 112
+          }
+        },
+        "calibration": {
+          "frames": 12834,
+          "trials": 72,
+          "plans": [
+            "historical-group-0006",
+            "historical-group-0022"
+          ],
+          "plan_count": 2,
+          "trials_by_family": {
+            "D3_LONG_HOLD": 18,
+            "sidewall_static": 54
+          }
+        },
+        "test": {
+          "frames": 62710,
+          "trials": 373,
+          "plans": [
+            "historical-group-0008",
+            "historical-group-0009",
+            "historical-group-0010",
+            "historical-group-0011",
+            "historical-group-0012",
+            "historical-group-0013"
+          ],
+          "plan_count": 6,
+          "trials_by_family": {
+            "sidewall_static": 162,
+            "D2_AXIAL_SLIDE": 72,
+            "cap_static": 112,
+            "D1_NORMAL_CYCLES": 27
+          }
+        }
+      },
+      "pairwise_plan_overlap": {
+        "train_all_calibration": [],
+        "train_all_test": [],
+        "calibration_test": []
+      }
+    },
+    {
+      "fold": 2,
+      "source_sha256": "b5bee0430ac317563b2b273fc6899663b8a83611a2b7f27875553d1218ba98b0",
+      "roles": {
+        "train_all": {
+          "frames": 106102,
+          "trials": 661,
+          "plans": [
+            "historical-group-0001",
+            "historical-group-0008",
+            "historical-group-0002",
+            "historical-group-0009",
+            "historical-group-0003",
+            "historical-group-0010",
+            "historical-group-0005",
+            "historical-group-0011",
+            "historical-group-0006",
+            "historical-group-0012",
+            "historical-group-0007"
+          ],
+          "plan_count": 11,
+          "trials_by_family": {
+            "sidewall_static": 323,
+            "D1_NORMAL_CYCLES": 26,
+            "D2_AXIAL_SLIDE": 70,
+            "D3_LONG_HOLD": 18,
+            "cap_static": 224
+          }
+        },
+        "calibration": {
+          "frames": 24786,
+          "trials": 117,
+          "plans": [
+            "historical-group-0004",
+            "historical-group-0013"
+          ],
+          "plan_count": 2,
+          "trials_by_family": {
+            "sidewall_static": 54,
+            "D1_NORMAL_CYCLES": 27,
+            "D2_AXIAL_SLIDE": 36
+          }
+        },
+        "test": {
+          "frames": 63730,
+          "trials": 408,
+          "plans": [
+            "historical-group-0014",
+            "historical-group-0015",
+            "historical-group-0016",
+            "historical-group-0017",
+            "historical-group-0018",
+            "historical-group-0019",
+            "historical-group-0020",
+            "historical-group-0021",
+            "historical-group-0022"
+          ],
+          "plan_count": 9,
+          "trials_by_family": {
+            "sidewall_static": 324,
+            "D1_NORMAL_CYCLES": 28,
+            "D2_AXIAL_SLIDE": 2,
+            "D4_TRANSVERSE_SLIDE": 54
+          }
+        }
+      },
+      "pairwise_plan_overlap": {
+        "train_all_calibration": [],
+        "train_all_test": [],
+        "calibration_test": []
+      }
+    }
+  ],
+  "interpretation": {
+    "trial_level_disjointness": "The script's trial-level fit/validation/conformal disjointness check is reproduced.",
+    "plan_level_independence": "Not satisfied: each fold's fit, validation, and conformal subsets all contain the same two acquisition plans.",
+    "conformal_claim": "The reported 15/7/25 conformal trials per fold are not 15/7/25 independent acquisition plans. Treat trial-block coverage as exploratory; plan-level conformal coverage is not established by this calibration split.",
+    "heldout_prediction": "This finding does not by itself invalidate point-prediction measurements on the outer heldout plans, which were split separately; it limits the independence/coverage interpretation of the uncertainty calibration and any claim based on its conformal sample count.",
+    "physical_truth": "All targets remain nominal machine-command or image-agreement labels, not measured contact truth or physical deformation in millimetres."
+  },
+  "resource_record_correction": {
+    "source": "[internal path omitted]",
+    "v4_host_peak_rss_gib_as_reported": 2.07,
+    "v4_gpu_peak_allocated_mib_as_reported": 70.2,
+    "configured_1_gib_or_4_gib_host_memory_limit": false,
+    "note": "The previous claim that this task had a 1 GiB memory limit was unsupported and incorrect; the preserved V4 run record explicitly says no 1 GiB or 4 GiB host limit was configured."
+  }
+}

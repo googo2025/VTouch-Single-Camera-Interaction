@@ -1,0 +1,364 @@
+{
+  "original": "TemporalContactDetector, unfitted; original heat plus two trajectory interpretations",
+  "fixed_candidate_rule": "same registered group, at least 3 samples over .20–.55 s, nominal ring-registered travel ≥ 2 mm, ≥ 70% monotone",
+  "truth": "held-out machine-command timing and nominal axial displacement only",
+  "total": {
+    "sliding": {
+      "windows": 124,
+      "hot": 32,
+      "original_fast_flag": 0,
+      "ring_path": 0,
+      "ring_path_correct": 0
+    },
+    "fixed": {
+      "windows": 508,
+      "hot": 164,
+      "original_fast_flag": 0,
+      "ring_path": 0,
+      "ring_path_correct": 0
+    },
+    "idle": {
+      "windows": 1339,
+      "hot": 0,
+      "original_fast_flag": 0,
+      "ring_path": 0,
+      "ring_path_correct": 0
+    }
+  },
+  "clips": [
+    {
+      "key": "a8cf578cff3cc41b6a9c0c92",
+      "name": "轴向滑动 Y65到85 深度5 速度20",
+      "frames": 165,
+      "seconds": 7.708412199979648,
+      "sliding": {
+        "windows": 12,
+        "hot": 4,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 91,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "6f1c82e69173f1e821985024",
+      "name": "轴向滑动 Y65到85 深度5 速度5",
+      "frames": 301,
+      "seconds": 14.107675100036431,
+      "sliding": {
+        "windows": 18,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 134,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "92cdd01f4725c4f8d6fe0bd7",
+      "name": "轴向滑动 Y65到85 深度15 速度20",
+      "frames": 187,
+      "seconds": 8.943416899943259,
+      "sliding": {
+        "windows": 10,
+        "hot": 9,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 94,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "ee9fa313fdc22c97a5a10eee",
+      "name": "轴向滑动 Y65到85 深度15 速度5",
+      "frames": 320,
+      "seconds": 21.755660799972247,
+      "sliding": {
+        "windows": 22,
+        "hot": 8,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 133,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "558101e66a7af7218d79e095",
+      "name": "轴向滑动 Y85到65 深度5 速度20",
+      "frames": 155,
+      "seconds": 9.85127330000978,
+      "sliding": {
+        "windows": 11,
+        "hot": 1,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 92,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "77c8fba7598567a51a3ba560",
+      "name": "轴向滑动 Y85到65 深度5 速度5",
+      "frames": 249,
+      "seconds": 20.270724100002553,
+      "sliding": {
+        "windows": 18,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 123,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "f31841de7c29320d59ca7d58",
+      "name": "轴向滑动 Y85到65 深度15 速度20",
+      "frames": 180,
+      "seconds": 14.663278299965896,
+      "sliding": {
+        "windows": 12,
+        "hot": 8,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 93,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "5b32cccf0bdfc27c16d08fac",
+      "name": "轴向滑动 Y85到65 深度15 速度5",
+      "frames": 280,
+      "seconds": 22.839990700013004,
+      "sliding": {
+        "windows": 21,
+        "hot": 2,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 130,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "b7e26d58e2726e0026c22635",
+      "name": "法向往复 Y65 深度0至15 速度10 往复3次",
+      "frames": 215,
+      "seconds": 17.40662819996942,
+      "sliding": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 86,
+        "hot": 60,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 100,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "ee652f2979a5c1e939e26481",
+      "name": "法向往复 Y80 深度0至15 速度10 往复3次",
+      "frames": 216,
+      "seconds": 16.245096100028604,
+      "sliding": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 87,
+        "hot": 70,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 99,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "d19ed06eac7598fd368fabf9",
+      "name": "长按保持 Y65 深度10 保持15秒 恢复10秒",
+      "frames": 351,
+      "seconds": 17.193679200019687,
+      "sliding": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 166,
+        "hot": 10,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 128,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    },
+    {
+      "key": "7c795e8dff5c9971193d2b76",
+      "name": "长按保持 Y85 深度15 保持15秒 恢复10秒",
+      "frames": 304,
+      "seconds": 14.580711299960967,
+      "sliding": {
+        "windows": 0,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "fixed": {
+        "windows": 169,
+        "hot": 24,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      },
+      "idle": {
+        "windows": 122,
+        "hot": 0,
+        "original_fast_flag": 0,
+        "ring_path": 0,
+        "ring_path_correct": 0
+      }
+    }
+  ],
+  "sb01": {
+    "frames": 513,
+    "mean_fps": 4.502967551480532,
+    "hot": 29,
+    "original_fast_flag": 0,
+    "registered_radial_candidate_frames": 0,
+    "gesture_labels_present": false
+  },
+  "mean_worker_seconds": 15.463878849991792,
+  "runtime_seconds": 76.07971630000975
+}

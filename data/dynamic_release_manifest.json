@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "trial_count": 261,
+  "eligible_window_count": 27744,
+  "native_frame_clock_count": 68103,
+  "image_width": 160,
+  "image_height": 90,
+  "archive_name": "VTouch_dynamic_camera_160x90.zip",
+  "archive_bytes": 363687418,
+  "archive_sha256": "85658fa4b37ad969bc8300f3b70642d29866e81b5586320d390ded0d5fe9d686",
+  "numeric_file_sha256": "4c0c99fe7c86ea675e540b31a868ac75a36162e00bfd3c16b0ecdf6b1a6aae21",
+  "frozen_metrics_sources": {
+    "primary_sha256": "0de025996e77e478d89a49390770fe52cf9392d7152d654b8d7bb87d4c08999b",
+    "exploratory_sha256": "7706249a009bdaeb1a9e22b18aa3d93838e287900511b4008bf3edcc2dbff1e4"
+  },
+  "acquisition_reference": "First three 160×90 grayscale exposures, per-pixel median",
+  "orientation": "All dynamic trials use nominal fixture setting A=0°, B=90°",
+  "software": {
+    "opencv": "4.11.0",
+    "numpy": "1.26.4"
+  }
+}

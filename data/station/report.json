@@ -1,0 +1,735 @@
+{
+  "source": "VTouch calibrated station inventory (internal archival fingerprint retained)",
+  "inventory_sha": "9dd8ecd82c6cd10e22d46f7c3686e1b52b4e5ed08d6e6d1578b002772cbe936a",
+  "fold_rule": "Entire experimental plan kept together. Main unsupported A-angle index modulo four. Supported A=0 stress trained on unsupported A=0 only.",
+  "n_total": 467,
+  "n_valid": 467,
+  "n_fail": 0,
+  "coverage": {
+    "hotspot": 358,
+    "arcs": 449,
+    "both": 340,
+    "side": 288
+  },
+  "metrics": {
+    "prior": {
+      "main": {
+        "n": 431,
+        "n_positive": 324,
+        "axial_mae": 11.11111111111111,
+        "axial_p90": 20.0,
+        "zone": 0.5555555555555556,
+        "travel_mae": 4.994199535962877,
+        "travel_p90": 10.0,
+        "loading_auroc": 0.49649532710280375,
+        "loading_tpr": 1.0,
+        "loading_fpr": 1.0,
+        "angle_mae": 90.0,
+        "angle_p90": 150.0
+      },
+      "support_stress": {
+        "n": 36,
+        "n_positive": 27,
+        "axial_mae": 11.11111111111111,
+        "axial_p90": 20.0,
+        "zone": 0.5555555555555556,
+        "travel_mae": 5.0,
+        "travel_p90": 10.0,
+        "loading_auroc": 0.5,
+        "loading_tpr": 1.0,
+        "loading_fpr": 1.0,
+        "angle_mae": null,
+        "angle_p90": null
+      }
+    },
+    "appearance": {
+      "main": {
+        "n": 431,
+        "n_positive": 324,
+        "axial_mae": 6.079684284979424,
+        "axial_p90": 11.97708333333333,
+        "zone": 0.8271604938271605,
+        "travel_mae": 1.1937838360402167,
+        "travel_p90": 3.453125,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 22.846654424643155,
+        "angle_p90": 58.84935547967145
+      },
+      "support_stress": {
+        "n": 36,
+        "n_positive": 27,
+        "axial_mae": 7.388695987654323,
+        "axial_p90": 14.665625,
+        "zone": 0.8148148148148148,
+        "travel_mae": 3.025028935185185,
+        "travel_p90": 6.21875,
+        "loading_auroc": 1.0,
+        "loading_tpr": 0.8888888888888888,
+        "loading_fpr": 0.0,
+        "angle_mae": null,
+        "angle_p90": null
+      }
+    },
+    "DIS": {
+      "main": {
+        "n": 431,
+        "n_positive": 324,
+        "axial_mae": 2.2980967078189307,
+        "axial_p90": 5.506249999999993,
+        "zone": 0.9135802469135802,
+        "travel_mae": 0.38081254833720024,
+        "travel_p90": 1.1718749999999964,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 10.716677619161146,
+        "angle_p90": 21.512205199451504
+      },
+      "support_stress": {
+        "n": 36,
+        "n_positive": 27,
+        "axial_mae": 8.90605709876543,
+        "axial_p90": 16.817708333333336,
+        "zone": 0.5555555555555556,
+        "travel_mae": 1.6488715277777777,
+        "travel_p90": 3.9609375,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": null,
+        "angle_p90": null
+      }
+    },
+    "hotspot": {
+      "main": {
+        "n": 431,
+        "n_positive": 324,
+        "axial_mae": 2.482285236625515,
+        "axial_p90": 5.076041666666674,
+        "zone": 0.9444444444444444,
+        "travel_mae": 0.8521328789636504,
+        "travel_p90": 2.463541666666668,
+        "loading_auroc": 0.9999711549555786,
+        "loading_tpr": 0.9969135802469136,
+        "loading_fpr": 0.0,
+        "angle_mae": 17.522637284045388,
+        "angle_p90": 35.59336870405327
+      },
+      "support_stress": {
+        "n": 36,
+        "n_positive": 27,
+        "axial_mae": 6.1729359567901225,
+        "axial_p90": 10.158854166666673,
+        "zone": 0.8888888888888888,
+        "travel_mae": 1.0506606867283954,
+        "travel_p90": 2.509114583333332,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": null,
+        "angle_p90": null
+      }
+    },
+    "rings": {
+      "main": {
+        "n": 431,
+        "n_positive": 324,
+        "axial_mae": 3.6184413580246915,
+        "axial_p90": 7.6317708333333325,
+        "zone": 0.8703703703703703,
+        "travel_mae": 1.1879108662026294,
+        "travel_p90": 2.8437499999999982,
+        "loading_auroc": 0.9992211838006231,
+        "loading_tpr": 0.9907407407407407,
+        "loading_fpr": 0.0,
+        "angle_mae": 32.68354892505834,
+        "angle_p90": 63.64725849431797
+      },
+      "support_stress": {
+        "n": 36,
+        "n_positive": 27,
+        "axial_mae": 9.144675925925927,
+        "axial_p90": 18.39375000000001,
+        "zone": 0.5925925925925926,
+        "travel_mae": 4.021846064814815,
+        "travel_p90": 8.03125,
+        "loading_auroc": 0.897119341563786,
+        "loading_tpr": 0.9629629629629629,
+        "loading_fpr": 0.7777777777777778,
+        "angle_mae": null,
+        "angle_p90": null
+      }
+    },
+    "hotspot_rings": {
+      "main": {
+        "n": 431,
+        "n_positive": 324,
+        "axial_mae": 2.1231513631687244,
+        "axial_p90": 4.025000000000005,
+        "zone": 0.9444444444444444,
+        "travel_mae": 0.6139307811291569,
+        "travel_p90": 1.75,
+        "loading_auroc": 1.0,
+        "loading_tpr": 0.9969135802469136,
+        "loading_fpr": 0.0,
+        "angle_mae": 18.51463749603421,
+        "angle_p90": 37.553438546103095
+      },
+      "support_stress": {
+        "n": 36,
+        "n_positive": 27,
+        "axial_mae": 5.752893518518515,
+        "axial_p90": 10.404166666666674,
+        "zone": 0.9259259259259259,
+        "travel_mae": 2.275896990740741,
+        "travel_p90": 4.893229166666666,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": null,
+        "angle_p90": null
+      }
+    },
+    "spatial_fusion": {
+      "main": {
+        "n": 431,
+        "n_positive": 324,
+        "axial_mae": 2.0820634002057616,
+        "axial_p90": 4.231249999999998,
+        "zone": 0.9259259259259259,
+        "travel_mae": 0.7408280162412993,
+        "travel_p90": 2.020833333333334,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 19.52899510721726,
+        "angle_p90": 39.45209916731537
+      },
+      "support_stress": {
+        "n": 36,
+        "n_positive": 27,
+        "axial_mae": 6.429205246913581,
+        "axial_p90": 11.027083333333337,
+        "zone": 0.8518518518518519,
+        "travel_mae": 2.5937499999999996,
+        "travel_p90": 6.945312500000001,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": null,
+        "angle_p90": null
+      }
+    }
+  },
+  "folds": {
+    "prior": [
+      {
+        "n": 107,
+        "n_positive": 81,
+        "axial_mae": 11.11111111111111,
+        "axial_p90": 20.0,
+        "zone": 0.5555555555555556,
+        "travel_mae": 4.9766355140186915,
+        "travel_p90": 7.5,
+        "loading_auroc": 0.5,
+        "loading_tpr": 1.0,
+        "loading_fpr": 1.0,
+        "angle_mae": 80.0,
+        "angle_p90": 120.0
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 11.11111111111111,
+        "axial_p90": 20.0,
+        "zone": 0.5555555555555556,
+        "travel_mae": 5.0,
+        "travel_p90": 10.0,
+        "loading_auroc": 0.5,
+        "loading_tpr": 1.0,
+        "loading_fpr": 1.0,
+        "angle_mae": 90.0,
+        "angle_p90": 150.0
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 11.11111111111111,
+        "axial_p90": 20.0,
+        "zone": 0.5555555555555556,
+        "travel_mae": 5.0,
+        "travel_p90": 10.0,
+        "loading_auroc": 0.5,
+        "loading_tpr": 1.0,
+        "loading_fpr": 1.0,
+        "angle_mae": 100.0,
+        "angle_p90": 180.0
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 11.11111111111111,
+        "axial_p90": 20.0,
+        "zone": 0.5555555555555556,
+        "travel_mae": 5.0,
+        "travel_p90": 10.0,
+        "loading_auroc": 0.5,
+        "loading_tpr": 1.0,
+        "loading_fpr": 1.0,
+        "angle_mae": 90.0,
+        "angle_p90": 150.0
+      }
+    ],
+    "appearance": [
+      {
+        "n": 107,
+        "n_positive": 81,
+        "axial_mae": 5.786779835390948,
+        "axial_p90": 10.244791666666657,
+        "zone": 0.8765432098765432,
+        "travel_mae": 1.299503504672897,
+        "travel_p90": 4.045833333333333,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 25.598170742658752,
+        "angle_p90": 60.02876464052352
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 8.414480452674896,
+        "axial_p90": 19.04166666666667,
+        "zone": 0.6666666666666666,
+        "travel_mae": 1.0045331790123457,
+        "travel_p90": 2.960937499999999,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 13.118630154949471,
+        "angle_p90": 28.66505735228344
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 4.456725823045268,
+        "axial_p90": 9.380208333333325,
+        "zone": 0.9012345679012346,
+        "travel_mae": 1.2859278549382718,
+        "travel_p90": 3.621875000000001,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 23.79371881635368,
+        "angle_p90": 67.80622530809829
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 5.660751028806582,
+        "axial_p90": 10.463541666666671,
+        "zone": 0.8641975308641975,
+        "travel_mae": 1.186149691358025,
+        "travel_p90": 3.0401041666666657,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 28.87609798461071,
+        "angle_p90": 79.10805292469774
+      }
+    ],
+    "DIS": [
+      {
+        "n": 107,
+        "n_positive": 81,
+        "axial_mae": 2.122813786008231,
+        "axial_p90": 5.119791666666666,
+        "zone": 0.9135802469135802,
+        "travel_mae": 0.31225661993769466,
+        "travel_p90": 0.9583333333333321,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 11.964177182273856,
+        "angle_p90": 24.477656820143807
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.3472865226337447,
+        "axial_p90": 5.927083333333334,
+        "zone": 0.9012345679012346,
+        "travel_mae": 0.34789737654320985,
+        "travel_p90": 1.0156249999999996,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 9.126881679739403,
+        "angle_p90": 17.34098733652371
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.1629372427983555,
+        "axial_p90": 5.583333333333343,
+        "zone": 0.9135802469135802,
+        "travel_mae": 0.4268422067901234,
+        "travel_p90": 1.1786458333333336,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 11.359887171866024,
+        "angle_p90": 20.438628263262217
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.55934927983539,
+        "axial_p90": 5.354166666666664,
+        "zone": 0.9259259259259259,
+        "travel_mae": 0.4356192129629629,
+        "travel_p90": 1.3833333333333326,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 10.415764442765298,
+        "angle_p90": 22.063065988142455
+      }
+    ],
+    "hotspot": [
+      {
+        "n": 107,
+        "n_positive": 81,
+        "axial_mae": 2.590245627572017,
+        "axial_p90": 5.046875000000014,
+        "zone": 0.9629629629629629,
+        "travel_mae": 0.7664135514018693,
+        "travel_p90": 2.0989583333333344,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 19.249661060172773,
+        "angle_p90": 39.593299630341306
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.3323045267489713,
+        "axial_p90": 4.252604166666668,
+        "zone": 0.9506172839506173,
+        "travel_mae": 0.8763985339506171,
+        "travel_p90": 2.4708333333333337,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 21.57224738876912,
+        "angle_p90": 38.42837269242045
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.368955761316872,
+        "axial_p90": 4.429687499999993,
+        "zone": 0.9259259259259259,
+        "travel_mae": 0.8010947145061728,
+        "travel_p90": 2.4161458333333323,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 12.486775617925316,
+        "angle_p90": 25.461387193134954
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.6376350308641983,
+        "axial_p90": 5.729166666666671,
+        "zone": 0.9382716049382716,
+        "travel_mae": 0.9638310185185185,
+        "travel_p90": 2.878125,
+        "loading_auroc": 1.0,
+        "loading_tpr": 0.9876543209876543,
+        "loading_fpr": 0.0,
+        "angle_mae": 16.781865069314343,
+        "angle_p90": 30.225999296724893
+      }
+    ],
+    "rings": [
+      {
+        "n": 107,
+        "n_positive": 81,
+        "axial_mae": 3.4461805555555562,
+        "axial_p90": 7.520833333333332,
+        "zone": 0.8641975308641975,
+        "travel_mae": 1.1433995327102804,
+        "travel_p90": 2.7156250000000006,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 33.710001581599776,
+        "angle_p90": 64.1486474850588
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 4.150077160493827,
+        "axial_p90": 9.182291666666668,
+        "zone": 0.8518518518518519,
+        "travel_mae": 1.2913290895061726,
+        "travel_p90": 3.363020833333333,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 23.723430749870356,
+        "angle_p90": 48.186508657881774
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 3.27829218106996,
+        "axial_p90": 6.531250000000007,
+        "zone": 0.8765432098765432,
+        "travel_mae": 1.242959104938271,
+        "travel_p90": 3.015104166666668,
+        "loading_auroc": 0.998856881572931,
+        "loading_tpr": 0.9753086419753086,
+        "loading_fpr": 0.0,
+        "angle_mae": 37.09422684307222,
+        "angle_p90": 80.62666330414226
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 3.5992155349794244,
+        "axial_p90": 7.427083333333329,
+        "zone": 0.8888888888888888,
+        "travel_mae": 1.0735435956790125,
+        "travel_p90": 2.734374999999998,
+        "loading_auroc": 0.9990855052583447,
+        "loading_tpr": 0.9876543209876543,
+        "loading_fpr": 0.0,
+        "angle_mae": 36.20653652569102,
+        "angle_p90": 61.83165967574445
+      }
+    ],
+    "hotspot_rings": [
+      {
+        "n": 107,
+        "n_positive": 81,
+        "axial_mae": 2.179269547325103,
+        "axial_p90": 3.645833333333334,
+        "zone": 0.9506172839506173,
+        "travel_mae": 0.5733547507788163,
+        "travel_p90": 1.3927083333333328,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 21.24548487297881,
+        "angle_p90": 41.80088054766719
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.107510288065843,
+        "axial_p90": 4.807291666666668,
+        "zone": 0.9382716049382716,
+        "travel_mae": 0.7047164351851852,
+        "travel_p90": 1.9296874999999991,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 19.103498997080273,
+        "angle_p90": 37.96310950435665
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 1.9005915637860096,
+        "axial_p90": 3.6822916666666643,
+        "zone": 0.9382716049382716,
+        "travel_mae": 0.5346739969135803,
+        "travel_p90": 1.6385416666666672,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 14.45007165643987,
+        "angle_p90": 32.96482888269139
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.305234053497943,
+        "axial_p90": 4.677083333333332,
+        "zone": 0.9506172839506173,
+        "travel_mae": 0.6426022376543211,
+        "travel_p90": 1.7796874999999999,
+        "loading_auroc": 1.0,
+        "loading_tpr": 0.9876543209876543,
+        "loading_fpr": 0.0,
+        "angle_mae": 19.259494457637896,
+        "angle_p90": 35.31094582845361
+      }
+    ],
+    "spatial_fusion": [
+      {
+        "n": 107,
+        "n_positive": 81,
+        "axial_mae": 2.330632716049383,
+        "axial_p90": 4.255208333333336,
+        "zone": 0.9259259259259259,
+        "travel_mae": 0.6823403426791275,
+        "travel_p90": 1.8885416666666672,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 22.220100470308104,
+        "angle_p90": 42.64735220072953
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.0503472222222228,
+        "axial_p90": 4.223958333333332,
+        "zone": 0.9259259259259259,
+        "travel_mae": 0.8849826388888887,
+        "travel_p90": 2.899999999999998,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 21.462302926807677,
+        "angle_p90": 45.89908935742042
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 1.8850308641975302,
+        "axial_p90": 4.020833333333329,
+        "zone": 0.9135802469135802,
+        "travel_mae": 0.7637442129629629,
+        "travel_p90": 1.6416666666666675,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 16.72250285632711,
+        "angle_p90": 30.186193823644942
+      },
+      {
+        "n": 108,
+        "n_positive": 81,
+        "axial_mae": 2.0622427983539096,
+        "axial_p90": 4.255208333333329,
+        "zone": 0.9382716049382716,
+        "travel_mae": 0.6317033179012346,
+        "travel_p90": 1.6932291666666661,
+        "loading_auroc": 1.0,
+        "loading_tpr": 1.0,
+        "loading_fpr": 0.0,
+        "angle_mae": 17.711074175426145,
+        "angle_p90": 33.52399345974442
+      }
+    ]
+  },
+  "paired": {
+    "hotspot_rings": {
+      "hotspot": {
+        "axial_mm": {
+          "delta_plan_macro": -0.35913387345678993,
+          "lower": -0.5745179478523662,
+          "upper": -0.11757571373456828,
+          "clusters": 12
+        },
+        "travel_mm": {
+          "delta_plan_macro": -0.23767798583553787,
+          "lower": -0.328016357852458,
+          "upper": -0.1495225358589616,
+          "clusters": 12
+        }
+      },
+      "rings": {
+        "axial_mm": {
+          "delta_plan_macro": -1.495289994855967,
+          "lower": -1.7676243409207817,
+          "upper": -1.2264017489711934,
+          "clusters": 12
+        },
+        "travel_mm": {
+          "delta_plan_macro": -0.5743045221560846,
+          "lower": -0.7002698981068121,
+          "upper": -0.46610936294367267,
+          "clusters": 12
+        }
+      },
+      "DIS": {
+        "axial_mm": {
+          "delta_plan_macro": -0.17494534465020561,
+          "lower": -0.5408158918467081,
+          "upper": 0.18113827803497906,
+          "clusters": 12
+        },
+        "travel_mm": {
+          "delta_plan_macro": 0.233347800925926,
+          "lower": 0.14044385368441376,
+          "upper": 0.3206506196952161,
+          "clusters": 12
+        }
+      }
+    },
+    "spatial_fusion": {
+      "hotspot": {
+        "axial_mm": {
+          "delta_plan_macro": -0.4002218364197532,
+          "lower": -0.6169027697402266,
+          "upper": -0.1587549029063786,
+          "clusters": 12
+        },
+        "travel_mm": {
+          "delta_plan_macro": -0.11010757688492068,
+          "lower": -0.2595533587205137,
+          "upper": 0.039557404479442136,
+          "clusters": 12
+        }
+      },
+      "rings": {
+        "axial_mm": {
+          "delta_plan_macro": -1.53637795781893,
+          "lower": -1.8626077031892991,
+          "upper": -1.2421199845679016,
+          "clusters": 12
+        },
+        "travel_mm": {
+          "delta_plan_macro": -0.44673411320546735,
+          "lower": -0.5405939291225751,
+          "upper": -0.35157352292768945,
+          "clusters": 12
+        }
+      },
+      "DIS": {
+        "axial_mm": {
+          "delta_plan_macro": -0.21603330761316883,
+          "lower": -0.5576139724794243,
+          "upper": 0.16059108153292193,
+          "clusters": 12
+        },
+        "travel_mm": {
+          "delta_plan_macro": 0.36091820987654316,
+          "lower": 0.22437940055941372,
+          "upper": 0.5037281177662034,
+          "clusters": 12
+        }
+      }
+    }
+  },
+  "wall_s": 62.56139270000858,
+  "workers": 6,
+  "cv2": "4.11.0",
+  "python": "3.10.19",
+  "archived_features_sha256": "7a65172bbbc17439db3d8148604e37335cd6408f46a6da87c0b9ad22dd432320",
+  "public_features_sha256": "9b0eb37ee7dcd0388a01ed8c8f2716f346e60f9fbd58b7b95ea8a82f69b275f4",
+  "archived_source_scripts_sha256": {
+    "station_ablation.py": "173bd473129d56b63783dc59dbec21e27b459e779cf67c185190a7dcc7601112",
+    "point_hotspot.py": "0a4c0f3acb101ec105829714a380059213b83ab2336cc2652d088a61eb7aa703",
+    "point_arcs.py": "20f3a22f5421edc63c7e1b4d4b37384816806177201280870e2d5b631554e7b6"
+  }
+}

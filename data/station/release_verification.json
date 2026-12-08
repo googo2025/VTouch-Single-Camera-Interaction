@@ -1,0 +1,24 @@
+{
+  "verified_trials": 467,
+  "verified_frame_pngs": 3736,
+  "verified_methods": 7,
+  "verified_trial_method_outputs": 3269,
+  "frame_shard_bytes": 1300871548,
+  "replay_from_frozen_features": true,
+  "replay_from_lossless_pixels": true,
+  "prediction_table_exact_at_stored_7_decimals": true,
+  "archive_image_and_grayscale_sha256s_verified": true,
+  "public_file_sha256": {
+    "features.jsonl": "9b0eb37ee7dcd0388a01ed8c8f2716f346e60f9fbd58b7b95ea8a82f69b275f4",
+    "predictions.json": "2c8f7750ed15881341643671e284da56c1c311d285ab425ca19a23e832d576bd",
+    "protocol.json": "0d8ce4bd8a69b529217367ae7172c11c5625fc13f9592c31828afc1ac809167d",
+    "report.json": "eb4f667d33f1cf3ce549e857921dc13205af690d96ad95c794fd2187e1daa31b",
+    "frames_manifest.json": "69521171631ce5f7e2fc5199631bbb54e0714417033d3865b73a6bc807d24b28"
+  },
+  "verified_environment": {
+    "python": "3.10.19",
+    "opencv": "4.11.0",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.7.2"
+  }
+}

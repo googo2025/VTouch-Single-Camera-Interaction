@@ -1,0 +1,138 @@
+{
+  "training_trials": 156,
+  "calibration_trials": 27,
+  "test_trials": 78,
+  "test_frames": 23245,
+  "test_support": [
+    false
+  ],
+  "input": "Internal camera frames, fixed unloaded image, acquisition clock. Temporal differences are causal.",
+  "settings": {
+    "event": {
+      "threshold": 0.12,
+      "margin": 0.075,
+      "settle": 0.0,
+      "cal_counts": {
+        "press_wanted": 81,
+        "press_output": 81,
+        "press_matched": 71,
+        "release_wanted": 81,
+        "release_output": 81,
+        "release_matched": 81
+      },
+      "cal_f1": [
+        0.8765432098765432,
+        1.0
+      ]
+    },
+    "station": {
+      "tree_fraction": 1.0,
+      "calibration_trial_mae": 1.4240188804225768,
+      "tested_blends": {
+        "0.0": 2.1753536505416995,
+        "0.33": 1.7711187422745356,
+        "0.67": 1.4764830245104184,
+        "1.0": 1.4240188804225768
+      }
+    },
+    "motion": {
+      "threshold": 0.49,
+      "excess": 0.0,
+      "calibration": {
+        "target": 1136,
+        "hit": 115,
+        "still": 16117,
+        "false": 53
+      },
+      "calibration_quiet_window_budget": 0.03
+    }
+  },
+  "metrics": {
+    "counts": {
+      "press_target": 130,
+      "press_output": 135,
+      "press_matched": 122,
+      "release_target": 130,
+      "release_output": 135,
+      "release_matched": 129,
+      "zone_frames": 12295,
+      "zone_output": 11918,
+      "zone_correct": 11669,
+      "normal_windows": 6507,
+      "false_slide_frames": 55,
+      "slide_windows": 559,
+      "slide_output": 550,
+      "slide_correct": 550,
+      "long_hold_positive": 3088,
+      "long_hold_detected": 3060
+    },
+    "by_family": {
+      "D3_LONG_HOLD": {
+        "press_target": 18,
+        "press_output": 19,
+        "press_matched": 18,
+        "release_target": 18,
+        "release_output": 19,
+        "release_matched": 18,
+        "zone_frames": 3088,
+        "zone_output": 3060,
+        "zone_correct": 3044,
+        "long_hold_positive": 3088,
+        "long_hold_detected": 3060
+      },
+      "D2_AXIAL_SLIDE": {
+        "press_target": 34,
+        "press_output": 35,
+        "press_matched": 34,
+        "release_target": 34,
+        "release_output": 35,
+        "release_matched": 33,
+        "zone_frames": 2394,
+        "zone_output": 2340,
+        "zone_correct": 2309,
+        "slide_windows": 559,
+        "slide_output": 550,
+        "slide_correct": 550
+      },
+      "D1_NORMAL_CYCLES": {
+        "press_target": 78,
+        "press_output": 81,
+        "press_matched": 70,
+        "release_target": 78,
+        "release_output": 81,
+        "release_matched": 78,
+        "zone_frames": 6813,
+        "zone_output": 6518,
+        "zone_correct": 6316,
+        "normal_windows": 6507,
+        "false_slide_frames": 55
+      }
+    },
+    "baseline": {
+      "press_target": 130,
+      "press_output": 130,
+      "press_matched": 107,
+      "release_target": 130,
+      "release_output": 129,
+      "release_matched": 115,
+      "zone_frames": 12295,
+      "zone_output": 11594,
+      "zone_correct": 10756,
+      "normal_windows": 6507,
+      "false_slide_frames": 481,
+      "slide_windows": 559,
+      "slide_output": 457,
+      "slide_correct": 456,
+      "long_hold_positive": 3088,
+      "long_hold_detected": 3036
+    }
+  },
+  "data_id": "af3135dbda9d68754c0e7063098c6510aeb325c1e22bf3a2339da7af2f34c1c5",
+  "split_id": "4109abc44e3f24f0e5ad2dbd3d6b91f6067b3e06a6b66da314514d098cd3a26f",
+  "model_id": "6a252f8d511c46e1d9e19689ae3159ea393faa9787bfb9ae7d63e8b2dede13aa",
+  "shape_teacher_rows_used": 0,
+  "evaluated_on": "Original development TEST fold 00",
+  "deployed": false,
+  "compute_workers": 4,
+  "wall_seconds": 87.74233919999097
+}

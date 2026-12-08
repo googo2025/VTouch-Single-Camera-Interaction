@@ -1,0 +1,58 @@
+{
+  "point_hotspot.py": {
+    "source_sha256": "0a4c0f3acb101ec105829714a380059213b83ab2336cc2652d088a61eb7aa703",
+    "change": "byte-for-byte"
+  },
+  "point_arcs.py": {
+    "source_sha256": "20f3a22f5421edc63c7e1b4d4b37384816806177201280870e2d5b631554e7b6",
+    "change": "byte-for-byte"
+  },
+  "point_arc_dense.py": {
+    "source_sha256": "9c29f106944e875860bd35347107bd29b9134c8892f785f774c174f084d42cd4",
+    "change": "byte-for-byte"
+  },
+  "point_arc_junctions.py": {
+    "source_sha256": "0707cc9139109d5604e869cfce0f56c34fec5b131a04e2f026839a34e171e273",
+    "change": "byte-for-byte"
+  },
+  "point_arc_recovery.py": {
+    "source_sha256": "2db765205f7cfb65dff835a01e713ea95cdf4d73299b174119d935d088ac7104",
+    "change": "byte-for-byte"
+  },
+  "point_crown_texture.py": {
+    "source_sha256": "24068979dd2600e1a06c9883f56b048338c25423ee45a27dac91100661bc9a56",
+    "change": "byte-for-byte"
+  },
+  "hotspot_remote.py": {
+    "source_sha256": "07dbbd27da8a2bd7050b67b5b5d0e9e1ed9046f7b2f1eb2928e6354745990aa0",
+    "change": "byte-for-byte"
+  },
+  "point_control.py": {
+    "source_sha256": "ef34019232e62b13979bb169eaf880b10e5e8442eef11e07499d1211412a1565",
+    "change": "byte-for-byte"
+  },
+  "RxAxes": {
+    "module": "rx_bridge.py",
+    "source_sha256": "5cd0276c9d09075801195cd7c54da2e4dd73cb8d0ac5ba393945fa5f17924763"
+  },
+  "CoreReader": {
+    "module": "core.py",
+    "source_sha256": "f9fc63bbcc8bafa4cb6173f2ea30f5d364528d283d14ee0ee76f8a4e5c53c11f"
+  },
+  "half": {
+    "module": "measure.py",
+    "source_sha256": "93e2aa1e71762cf9081cf2766df466b64ded5db00838dd653bc57621242bef73"
+  },
+  "highpass": {
+    "module": "responses.py",
+    "source_sha256": "31fffd74f91027e77b75be2e6741a5e591c31a0f4028b11d2e032d12fef23202"
+  },
+  "PointProbe": {
+    "module": "rx_point_check.py",
+    "source_sha256": "af6ab6da93dfbbc7db1dbb648699182fef78b106203d995fd291b23a03803a7d"
+  },
+  "NativePoint": {
+    "module": "point_native_worker.py",
+    "source_sha256": "7d037fc7b1015c546006fdce2f30734720b5ec757d78b70ab409b95111a5cf4a"
+  }
+}
